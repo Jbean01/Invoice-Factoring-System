@@ -112,7 +112,6 @@
   principal
   uint
 )
-
 ;; Protocol statistics
 (define-data-var total-invoices uint u0)
 (define-data-var total-invoice-value uint u0)
