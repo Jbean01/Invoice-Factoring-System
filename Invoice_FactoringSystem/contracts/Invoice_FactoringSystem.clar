@@ -82,7 +82,6 @@
   uint ;; invoice-id
   uint ;; count
 )
-
 ;; User invoice tracking
 (define-map issuer-invoices
   { issuer: principal, index: uint }
