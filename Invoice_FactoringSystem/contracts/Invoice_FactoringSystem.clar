@@ -554,7 +554,6 @@
     err-not-found
   )
 )
-
 (define-read-only (get-factor-statistics (factor principal))
   (match (map-get? factors factor)
     factor-data
