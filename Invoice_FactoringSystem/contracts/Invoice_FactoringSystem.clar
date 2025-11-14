@@ -172,7 +172,6 @@
 )
 
 ;; Public Functions - Factor Management
-
 (define-public (register-as-factor (current-time uint))
   (begin
     (asserts! (is-none (map-get? factors tx-sender)) err-factor-exists)
