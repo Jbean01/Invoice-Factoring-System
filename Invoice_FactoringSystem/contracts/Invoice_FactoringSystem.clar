@@ -279,7 +279,6 @@
 )
 
 ;; Public Functions - Invoice Factoring
-
 (define-public (factor-invoice (invoice-id uint) (current-time uint))
   (let (
     (invoice (unwrap! (map-get? invoices invoice-id) err-not-found))
