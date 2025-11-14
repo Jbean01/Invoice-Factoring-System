@@ -211,7 +211,6 @@
 )
 
 ;; Public Functions - Invoice Creation
-
 (define-public (create-invoice
   (debtor principal)
   (amount uint)
