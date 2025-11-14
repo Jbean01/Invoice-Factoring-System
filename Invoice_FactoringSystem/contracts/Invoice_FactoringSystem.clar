@@ -406,7 +406,6 @@
 )
 
 ;; Public Functions - Invoice Management
-
 (define-public (cancel-invoice (invoice-id uint))
   (let ((invoice (unwrap! (map-get? invoices invoice-id) err-not-found)))
     (asserts! (is-eq tx-sender (get issuer invoice)) err-unauthorized)
